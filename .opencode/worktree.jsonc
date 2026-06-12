@@ -1,0 +1,24 @@
+{
+  "$schema": "https://registry.kdco.dev/schemas/worktree.json",
+
+  // Worktree plugin configuration
+  // Documentation: https://github.com/kdcokenny/ocx
+
+  // Keep this inside the repo so worktrees stay within Claude Code's approved
+  // working directory. The default (~/.local/share/opencode/worktree/) is outside
+  // the repo — Claude Code prompts for permission to write there, and OpenCode
+  // doesn't surface that prompt, so subagents freeze silently with no error.
+  // .opencode/worktrees/ is gitignored by install.sh.
+  "worktreePath": ".opencode/worktrees",
+
+  "sync": {
+    "copyFiles": [],
+    "symlinkDirs": [],
+    "exclude": []
+  },
+
+  "hooks": {
+    "postCreate": [],
+    "preDelete": []
+  }
+}
